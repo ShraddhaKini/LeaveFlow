@@ -370,8 +370,7 @@ The system validates:
 | Production build | Build completes successfully |
 
 Local functional testing is completed.
-
-Remote deployment testing will be performed after the application is hosted.
+Remote deployment testing has been completed for employee and administrator login and dashboard accessibility..
 
 ## 18. Deployment
 
@@ -379,7 +378,7 @@ Remote deployment testing will be performed after the application is hosted.
 
 The application is designed for cloud deployment using separate frontend, backend and database hosting services.
 
-The planned deployment architecture is:
+The deployment architecture is:
 
 User Browser
       |
@@ -506,14 +505,25 @@ After deployment, verify:
 
 ### 18.9 Live Deployment URLs
 
-Frontend URL:
-TO_BE_UPDATED_AFTER_VERCEL_DEPLOYMENT
+| Service | Deployment URL |
+|---|---|
+| Frontend - Vercel | https://leave-flow-umber-theta.vercel.app |
+| Backend - Render | https://leaveflow-backend-i3rw.onrender.com |
+| Source Code - GitHub | https://github.com/ShraddhaKini/LeaveFlow |
 
-Backend URL:
-TO_BE_UPDATED_AFTER_RENDER_DEPLOYMENT
+### 18.10 Deployment Status
 
-GitHub Repository:
-TO_BE_UPDATED_AFTER_GITHUB_UPLOAD
+The LeaveFlow application has been successfully deployed to the cloud.
+
+- Frontend: Successfully deployed on Vercel.
+- Backend: Successfully deployed on Render.
+- Database: Connected to MongoDB Atlas.
+- Source code: Uploaded to GitHub.
+- Production build: Successfully completed.
+
+The application is accessible through modern web browsers using the live deployment URL.
+
+The backend uses Render's free hosting plan, which may introduce initial response delays after periods of inactivity.
 
 ## 19. Risks and Mitigation
 

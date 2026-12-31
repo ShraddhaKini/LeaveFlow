@@ -151,8 +151,8 @@ LeaveManagementSystem/
 ### Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd LeaveManagementSystem
+git clone https://github.com/ShraddhaKini/LeaveFlow.git
+cd LeaveFlow
 ```
 
 ### Backend Setup
@@ -432,14 +432,17 @@ Render and Vercel can automatically redeploy the application when automatic depl
 
 ## 16. Live Deployment URLs
 
-Frontend:
-TO_BE_UPDATED_AFTER_VERCEL_DEPLOYMENT
+| Service | URL |
+|---|---|
+| Live Application (Vercel) | https://leave-flow-umber-theta.vercel.app |
+| Backend API (Render) | https://leaveflow-backend-i3rw.onrender.com |
+| GitHub Repository | https://github.com/ShraddhaKini/LeaveFlow |
 
-Backend:
-TO_BE_UPDATED_AFTER_RENDER_DEPLOYMENT
+The frontend is deployed on Vercel, the backend is hosted on Render, and the database is hosted on MongoDB Atlas.
 
-GitHub Repository:
-TO_BE_UPDATED_AFTER_GITHUB_UPLOAD
+The application is accessible online without running a local development server.
+
+Note: The Render free instance may take 50 seconds or longer to respond after a period of inactivity.
 
 ## 17. Future Enhancements
 
